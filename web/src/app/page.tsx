@@ -11,24 +11,46 @@ export default async function Home() {
         </h1>
 
         <p>
-          I&rsquo;m J. Shamsul — or @jibone, if you&rsquo;ve seen me online.
-        </p>
-
-        <p>A husband, a father, and a son.</p>
-
-        <p>A knowledge seeker, a software builder, and an aspiring writer.</p>
-
-        <p>
-          A technologist philosopher, a digital storyteller, and a cyberspace
-          wanderer.
+          I am <strong>J. Shamsul</strong>, a Malaysian-born,
+          <br />
+          Singapore-based <strong>Staff Software Engineer</strong>.
         </p>
 
         <p>
-          A seasoned full-stack software engineer from Kuala Lumpur, now based
-          in sunny Singapore.
+          Currently working in the{" "}
+          <a href="https://www.streem.com.au" target="_blank">
+            real-time media intelligence
+          </a>{" "}
+          space, providing{" "}
+          <em>
+            <a href="https://www.cision.com/cisionone/" target="_blank">
+              AI-powered Insights with Human-driven Impact
+            </a>
+          </em>
+          . Previously, I spent nearly a decade with a{" "}
+          <a href="https://www.grab.com/" target="_blank">
+            ride-hailing start-up
+          </a>{" "}
+          from the Valley (Klang Valley, not Silicon), from its humble
+          beginnings, through its journey across the causeway, and eventually on
+          to the public markets, while{" "}
+          <em>
+            <a href="https://www.grab.com/sg/about/mission/" target="_blank">
+              Driving Southeast Asia Forward
+            </a>
+          </em>
+          .
         </p>
 
-        <p>When I’m not writing code, I write prose.</p>
+        <p>
+          I am a husband, a father, and a son. A software builder by trade, a
+          writer by inclination, and a seeker of beneficial knowledge.
+        </p>
+
+        <p>
+          Here, you’ll find my writings: essays, field notes, and occasional
+          ramblings, collected and archived for longevity.
+        </p>
       </div>
 
       <div className="pt-8 prose-custom">
